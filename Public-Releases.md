@@ -1,3 +1,4 @@
+![Logo](https://github.com/dekkit/PS2-Intro-Loader-Public-Releases/blob/master/Banner_small.jpg)
 # PS2 Intro Loader - Public Releases
 ## Development Team
 Krah.Johlito, Dekkit, Tupakaveli.
