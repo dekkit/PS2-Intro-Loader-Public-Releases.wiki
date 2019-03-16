@@ -6,6 +6,9 @@ Krah.Johlito, Dekkit, Tupakaveli.
 ## Download
 [PS2 Intro Loader V1.0](https://github.com/dekkit/PS2-Intro-Loader-Public-Releases/blob/master/PS2%20Intro%20Loader%20v1.0.zip)
 
+4.68 MB (4904341 bytes)
+MD5 = 7b892e29271f9c1e91d854485d71c4f9
+
 ## Description
 PS2 Intro Loader is a homebrew application that enables you to play a custom intro video file on your PlayStation 2. It will then exit to a specified ELF stored on your Memory Card.
 
